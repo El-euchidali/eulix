@@ -1,13 +1,13 @@
 # eulix
 
 [![tests](https://github.com/El-euchidali/eulix/actions/workflows/tests.yml/badge.svg)](https://github.com/El-euchidali/eulix/actions/workflows/tests.yml)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/El-euchidali/eulix/blob/main/LICENSE)
 
 Euler characteristic curves and surfaces of images, exact or differentiable, for any array library.
 
-![An image, its Euler characteristic curve, and the Euler characteristic surface of two images](docs/quickstart.png)
+![An image, its Euler characteristic curve, and the Euler characteristic surface of two images](https://raw.githubusercontent.com/El-euchidali/eulix/main/docs/quickstart.png)
 
-*Produced by [`examples/quickstart.py`](examples/quickstart.py).*
+*Produced by [`examples/quickstart.py`](https://github.com/El-euchidali/eulix/blob/main/examples/quickstart.py).*
 
 ```python
 import numpy as np
@@ -139,7 +139,7 @@ pip install -e ".[test]"
 pytest
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) to report a bug or propose a change.
+See [CONTRIBUTING.md](https://github.com/El-euchidali/eulix/blob/main/CONTRIBUTING.md) to report a bug or propose a change.
 
 ## Cost
 
